@@ -1,10 +1,10 @@
 package io.github.numq.example.hub
 
-import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.onEach
 import io.github.numq.example.playback.PlaybackService
 import io.github.numq.example.playback.PlaybackState
 import io.github.numq.example.usecase.UseCase
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.onEach
 
 class GetHub(
     private val hubRepository: HubRepository,
