@@ -1,11 +1,11 @@
 package io.github.numq.example.preview
 
-import io.github.numq.klarity.preview.PreviewManager
 import io.github.numq.example.item.Item
+import io.github.numq.example.renderer.RendererRegistry
+import io.github.numq.klarity.preview.PreviewManager
 import kotlinx.coroutines.*
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import io.github.numq.example.renderer.RendererRegistry
 import kotlin.time.Duration
 
 interface LoopPreviewService {
