@@ -1,8 +1,8 @@
 package io.github.numq.example.playlist.presentation
 
 import io.github.numq.example.event.Event
-import kotlinx.coroutines.flow.Flow
 import io.github.numq.example.playlist.Playlist
+import kotlinx.coroutines.flow.Flow
 import java.util.*
 
 sealed class PlaylistEvent private constructor() : Event<UUID> {
