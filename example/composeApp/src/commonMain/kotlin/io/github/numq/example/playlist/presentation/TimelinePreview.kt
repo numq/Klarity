@@ -8,11 +8,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.dp
+import io.github.numq.example.timestamp.formatTimestamp
 import io.github.numq.klarity.renderer.Renderer
 import io.github.numq.klarity.renderer.compose.Foreground
 import io.github.numq.klarity.renderer.compose.ImageScale
 import io.github.numq.klarity.renderer.compose.RendererComponent
-import io.github.numq.example.timestamp.formatTimestamp
 
 @Composable
 fun TimelinePreview(
