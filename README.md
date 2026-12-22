@@ -3,8 +3,8 @@
 <h1>Klarity</h1>
 </div>
 
-**Klarity** is a media (video and audio) player for **Compose Multiplatform** (desktop-only), built on top of the
-native **FFMpeg** and **PortAudio** libraries, and rendered using the **Skiko** library.
+**Klarity** is a media (video and audio) player for **Compose Multiplatform** (desktop-only), built on top of the native
+**FFMpeg** and **PortAudio** libraries, and rendered using the **Skiko** library.
 
 Since frames are rendered directly into the `Composable`, this eliminates the need for compatibility components like
 `SwingPanel`, making it possible to display any `Composable` as an overlay on top of a frame.
@@ -53,7 +53,7 @@ ___
 
 ## [1.0.5](https://github.com/numq/Klarity/releases/tag/1.0.5)
 
-> [!WARNING]  
+> [!WARNING]
 > Video-only media playback synchronization doesn't work
 
 ### Changed
@@ -149,8 +149,8 @@ limited:
 
 Future solution:
 
-- Implement Vulkan-based rendering when stable support becomes available in Skia, provided it maintains
-  the current seamless Compose integration without compatibility layers.
+- Implement Vulkan-based rendering when stable support becomes available in Skia, provided it maintains the current
+  seamless Compose integration without compatibility layers.
 
 ## Architecture
 
